@@ -1,6 +1,6 @@
 
 /**
- * Write a description of class Pelicula here.
+ * Clase Pelicula que guarda los datos de las peliculas añadidas.
  * 
  * @RubenCarrera 
  * @1.0
@@ -74,5 +74,23 @@ public class Pelicula
         }else{
             estrenadaEsteAno = true;
         }
+    }
+    
+    public void imprimirPelicula(){
+        String estrenada = "Recien Estrenada";
+        if (estrenadaEsteAno == false){
+            estrenada = "Estrenada otro año";
+        }
+        
+        System.out.println("Nombre: " + nombre + " | Duración: " + duracionMinutos + " minutos | " + estrenada );
+    }
+    
+    public String getPelicula(){
+        String estrenada = "Recien Estrenada";
+        if (estrenadaEsteAno == false){
+            estrenada = "Estrenada otro año";
+        }
+        String mensaje = ("Nombre: " + nombre + " | Duración: " + duracionMinutos + " minutos | " + estrenada);
+        return mensaje;
     }
 }
