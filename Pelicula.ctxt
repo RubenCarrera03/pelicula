@@ -1,0 +1,25 @@
+#BlueJ class context
+comment0.target=Pelicula
+comment0.text=\r\n\ Write\ a\ description\ of\ class\ Pelicula\ here.\r\n\ \r\n\ @RubenCarrera\ \r\n\ @1.0\r\n
+comment1.params=nombreP\ duracionEnMinutos
+comment1.target=Pelicula(java.lang.String,\ int)
+comment1.text=\r\n\ Crea\ una\ nueva\ pel\u00EDcula.\r\n\ @param\ nombreP\ nombre\ de\ la\ pelicula\r\n\ @param\ duracionEnMinutos\ cuanto\ dura\ la\ pelicula\ en\ minutos\r\n
+comment2.params=
+comment2.target=java.lang.String\ getNombre()
+comment2.text=\r\n\ M\u00E9todo\ para\ mostrar\ el\ nombre\ de\ la\ pelicula\r\n\ @return\ devuelve\ el\ nombre\ de\ la\ pelicula\r\n
+comment3.params=
+comment3.target=int\ getDuracionMinutos()
+comment3.text=\r\n\ M\u00E9todo\ para\ mostrar\ la\ duracion\ en\ minutos\ de\ la\ pelicula\r\n\ @return\ devuelve\ la\ duracion\ en\ minutos\ de\ la\ pelicula\r\n
+comment4.params=
+comment4.target=boolean\ getEstrenadaEsteAno()
+comment4.text=\r\n\ M\u00E9todo\ para\ mostrar\ si\ la\ pelicula\ fue\ estrenada\ este\ a\u00F1o\ o\ no\r\n\ @return\ devuelve\ un\ boolean\ en\ relacion\ al\ estreno\ de\ la\ pelicula\r\n\ Si\ es\ true,\ la\ pelicula\ fue\ estrenada\ este\ a\u00F1o\r\n\ Si\ es\ false,\ la\ pelicula\ fue\ estrenada\ otro\ a\u00F1o\ diferente\r\n
+comment5.params=nuevoNombre
+comment5.target=void\ setNombre(java.lang.String)
+comment5.text=\r\n\ M\u00E9todo\ para\ cambiar\ el\ nombre\ de\ la\ pelicula\r\n\ @param\ nuevoNombre\ nombre\ nuevo\ que\ se\ le\ quiere\ asignar\ a\ la\ pelicula\r\n
+comment6.params=duracionAnadida
+comment6.target=void\ versionExtendida(int)
+comment6.text=\r\n\ M\u00E9todo\ para\ a\u00F1adir\ duracion\ a\ la\ pelicula\r\n\ @param\ duracionAnadida\ cantidad\ de\ minutos\ que\ se\ le\ quieren\ a\u00F1adir\ a\ la\ pelicula\r\n
+comment7.params=
+comment7.target=void\ cambioEstreno()
+comment7.text=\r\n\ M\u00E9todo\ para\ cambiar\ si\ la\ pelicula\ fue\ estrenada\ en\ este\ mismo\ a\u00F1o\ o\ no\r\n
+numComments=8
